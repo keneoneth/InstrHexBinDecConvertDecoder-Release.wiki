@@ -14,15 +14,15 @@ Note: the input number is limited to 128 bits in the current version
 
 ## 2) Display Board - displays values, names and default values of all fields of a given instruction code
 
-when the user has input an instruction code, it will synchronously be shown automatically in hex/dec/bin formats in the last three rows of the table at the display board below  
+when the user has input an instruction code, it will synchronously and automatically be shown in hex/dec/bin formats in the last three rows of the table at the display board below  
 ![image](https://user-images.githubusercontent.com/42671855/199743582-16d53ee7-9b05-44b7-93f8-c66b7cb4794b.png)
 
-Besides the conversion, the display board will also show some other info. Row 1 shows the range [15:0] and length e.g. (16) of the code; Row 2 shows the name of that range (which is by default a '?', and to way to change this name is described in the next section); Row 3 shows the default binary code (e.g. the opcode and will be described in the next section).  
+Besides the conversion, the display board will also show some other info. Row 1 shows the range [15:0] and length e.g. (16) of the code; Row 2 shows the name of that range (which is by default a '?', and the way to change this name is described in the next section); Row 3 shows the default binary code (e.g. the opcode and will be described in the next section).  
 
-To split the instruction code into differnt fields, simply click the '||' signs at the table column. After selection, the '||' turns into red, and the instruction code is split afterwards. This is especially convenient for users whom want to verify if the correctness of the instruction code.  
+To split the instruction code into differnt fields, simply click the '||' signs at the table column. After selection, the '||' turns into a red color, and the instruction code is split afterwards. This is especially convenient for users whom want to verify the correctness of the instruction code.  
 ![image](https://user-images.githubusercontent.com/42671855/199746075-474316d1-7c8e-49df-8c2b-b2d076612352.png)
 
-Lastly, you may change the display board among 16,32,64,128 bit format, depending on your needs.  
+Lastly, you may change the display board among 16,32,64,128 bit formats, depending on your needs.  
 ![image](https://user-images.githubusercontent.com/42671855/199754143-a28cd28c-e66e-4131-ae32-19a10b081b10.png)
 
 
